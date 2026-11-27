@@ -1,0 +1,8 @@
+build/
+iso/
+*.iso
+*.o
+*.a
+*.img
+!HyperC/bootstrapped/hyperos.img
+!hyperos.img
